@@ -1,0 +1,32 @@
+{
+  "created_at": "2026-11-21T18:55:38",
+  "datasets": [
+    "diabetes",
+    "california_housing"
+  ],
+  "seeds": [
+    2026,
+    3026,
+    4026,
+    5026
+  ],
+  "structures": [
+    "linear",
+    "mlp"
+  ],
+  "losses": [
+    "mse",
+    "gaussian",
+    "laplace",
+    "student_t"
+  ],
+  "n_base_results": 64,
+  "n_base_expected": 64,
+  "n_bootstrap_conditions": 16,
+  "bootstrap_replicates": 30,
+  "n_mc_dropout_conditions": 8,
+  "mc_dropout_passes": 50,
+  "student_t_df": 5.0,
+  "device": "cpu",
+  "elapsed_seconds": 684.0948853492737
+}

@@ -1,0 +1,36 @@
+{
+  "diabetes": {
+    "source": "scikit-learn load_diabetes(scaled=False, as_frame=True)",
+    "n_samples": 442,
+    "n_features": 10,
+    "target_unit": "disease progression score",
+    "feature_names": [
+      "age",
+      "sex",
+      "bmi",
+      "bp",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ]
+  },
+  "california_housing": {
+    "source": "local CaliforniaHousing/cal_housing.data archive",
+    "n_samples": 20640,
+    "n_features": 8,
+    "target_unit": "US dollars, raw archive target; divide by 100000 to match sklearn fetch target",
+    "feature_names": [
+      "longitude",
+      "latitude",
+      "housingMedianAge",
+      "totalRooms",
+      "totalBedrooms",
+      "population",
+      "households",
+      "medianIncome"
+    ]
+  }
+}
